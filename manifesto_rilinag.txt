@@ -1,0 +1,28 @@
+=======================================================
+         MY OPEN SOURCE MANIFESTO                      
+=======================================================
+
+Author : rilinag
+Date   : 31 March 2026
+
+-------------------------------------------------------
+
+Every day, I rely on Git — a piece of software built
+not for profit, but for the shared good of anyone who
+needs it. To me, freedom means Peace. That single word
+captures what the open-source movement is really about:
+the freedom to learn, modify, and share knowledge freely.
+
+Git — the software at the heart of this audit — was
+created by Linus Torvalds to enable open collaboration.
+It shows how powerful community-driven development can be.
+I carry that belief forward. Given the chance, I would
+build AI tools and share it openly so others can learn,
+improve it, and build something greater.
+
+Open source is not just a licensing model.
+It is about freedom, collaboration, and progress.
+
+-------------------------------------------------------
+Signed: rilinag | 31 March 2026
+=======================================================
